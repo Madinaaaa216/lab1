@@ -413,3 +413,20 @@ exercises.c:71:10: error: dereferencing ‘void *’ pointer [-Werror]
 exercises.c:71:10: error: void value not ignored as it ought to be
 cc1: all warnings being treated as errors
 46002ae
+Fri Mar 20 06:25:48 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:69:17: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   69 |    int actual = first(L);
+      |                 ^~~~~
+exercises.c:70:17: error: comparison between pointer and integer [-Werror]
+   70 |    while(actual != NULL){
+      |                 ^~
+exercises.c:77:17: error: assignment to ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   77 |          actual = next(L);
+      |                 ^
+cc1: all warnings being treated as errors
+8cd813e
