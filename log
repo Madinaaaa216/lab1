@@ -642,3 +642,24 @@ arraylist.c:37:6: error: ‘pushFront’ defined but not used [-Werror=unused-fu
       |      ^~~~~~~~~
 cc1: all warnings being treated as errors
 92f85bc
+Fri Mar 20 06:31:08 PM UTC 2026: 
+ exercises.c | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:73:19: error: implicit declaration of function ‘getCurrent’; did you mean ‘popCurrent’? [-Wimplicit-function-declaration]
+   73 |          actual = getCurrent(L)
+      |                   ^~~~~~~~~~
+      |                   popCurrent
+exercises.c:73:17: error: assignment to ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   73 |          actual = getCurrent(L)
+      |                 ^
+exercises.c:73:32: error: expected ‘;’ before ‘}’ token
+   73 |          actual = getCurrent(L)
+      |                                ^
+      |                                ;
+   74 | 
+   75 |       }
+      |       ~                         
+ce6b97f

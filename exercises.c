@@ -65,11 +65,12 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
-/*
+
    int *actual = first(L);
    while(actual != NULL){
       if(*actual == elem){
          popCurrent(L);
+         actual = getCurrent(L)
          
       }
       else
@@ -83,7 +84,7 @@ void eliminaElementos(List*L, int elem){
    
 
 }
-*/
+
 /*
 Ejercicio 4.
 La función copia los punteros de la pila P1 en la pila P2.
