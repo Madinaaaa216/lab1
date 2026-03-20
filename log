@@ -13,3 +13,12 @@ exercises.c:81:27: error: expected ‘)’ before ‘(’ token
       |                           ^
       |                           )
 7b0aa0d
+Fri Mar 20 05:48:51 PM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:81:26: error: expected ‘)’ before ‘(’ token
+   81 |          void push(P2,top(P1))
+      |                          ^
+      |                          )
+28f0379
