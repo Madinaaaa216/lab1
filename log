@@ -342,3 +342,19 @@ stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is o
    11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
       |           ~~~~~~~^~~~~
 3b77b8d
+Fri Mar 20 06:05:42 PM UTC 2026: 
+ exercises.c | 1 -
+ 1 file changed, 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:82:15: error: passing argument 1 of ‘push’ from incompatible pointer type [-Wincompatible-pointer-types]
+   82 |          push(aux, top(P1));
+      |               ^~~
+      |               |
+      |               Stack * (*)() {aka List * (*)()}
+In file included from exercises.c:7:
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘Stack * (*)()’ {aka ‘List * (*)()’}
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+f0a2149
