@@ -65,6 +65,20 @@ posiciona en el elemento anterior.
 */
 
 void eliminaElementos(List*L, int elem){
+
+   void* actual = first(L)
+   while(actual != NULL){
+      if(actual == elem){
+         popCurrent(L);
+      }
+      else
+      {
+         actual = next(L);
+      }
+      
+      
+      
+   }
    
 
 }
@@ -87,6 +101,7 @@ void copia_pila(Stack* P1, Stack* P2) {
       push(P2, top(aux));
       pop(aux);
     }
+   
    
    }
 
