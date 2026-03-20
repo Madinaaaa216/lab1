@@ -70,7 +70,7 @@ void eliminaElementos(List*L, int elem){
    while(actual != NULL){
       if(*actual == elem){
          popCurrent(L);
-         actual = getCurrent(L);
+         actual = next(L);
          
       }
       else

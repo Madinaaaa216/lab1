@@ -677,3 +677,9 @@ exercises.c:73:17: error: assignment to ‘int *’ from ‘int’ makes pointer
    73 |          actual = getCurrent(L);
       |                 ^
 4b7b361
+Fri Mar 20 06:31:44 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  2|3
+total_score: 30/70
+79bdadb
