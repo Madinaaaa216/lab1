@@ -80,3 +80,19 @@ Fri Mar 20 05:54:51 PM UTC 2026:
  tests:  0|5
 total_score: 0/70
 b1895b3
+Fri Mar 20 05:58:18 PM UTC 2026: 
+ exercises.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:82:19: error: passing argument 1 of ‘pushBack’ from incompatible pointer type [-Wincompatible-pointer-types]
+   82 |          pushBack(aux,top(P1));
+      |                   ^~~
+      |                   |
+      |                   Stack * (*)() {aka List * (*)()}
+In file included from exercises.c:6:
+arraylist.h:20:21: note: expected ‘List *’ but argument is of type ‘Stack * (*)()’ {aka ‘List * (*)()’}
+   20 | void pushBack(List *L, void *dato);
+      |               ~~~~~~^
+72c540c
