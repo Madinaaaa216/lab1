@@ -2,3 +2,14 @@ Fri Mar 13 05:52:02 PM UTC 2026:
  tests:  0|5
 total_score: 0/70
 354f3aa
+Fri Mar 20 05:46:50 PM UTC 2026: 
+ exercises.c | 5 +++++
+ 1 file changed, 5 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:81:27: error: expected ‘)’ before ‘(’ token
+   81 |          void push(P2, top(P1))
+      |                           ^
+      |                           )
+7b0aa0d
