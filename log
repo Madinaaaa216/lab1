@@ -96,3 +96,20 @@ arraylist.h:20:21: note: expected ‘List *’ but argument is of type ‘Stack 
    20 | void pushBack(List *L, void *dato);
       |               ~~~~~~^
 72c540c
+Fri Mar 20 05:58:42 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:82:19: error: expected expression before ‘Stack’
+   82 |          pushBack(Stack* aux,top(P1));
+      |                   ^~~~~
+exercises.c:82:10: error: too few arguments to function ‘pushBack’
+   82 |          pushBack(Stack* aux,top(P1));
+      |          ^~~~~~~~
+In file included from exercises.c:6:
+arraylist.h:20:6: note: declared here
+   20 | void pushBack(List *L, void *dato);
+      |      ^~~~~~~~
+b2ad902
