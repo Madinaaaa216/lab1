@@ -39,14 +39,14 @@ Crea una Lista y agrega punteros a elementos del 1 al 10.
 Recuerda que la lista almacena punteros, por lo que
 debes reservar memoria para cada elemento que agregues.
 Al finalizar retorna la lista creada.
-*/
+
 
 List* crea_lista() {
    List* L = create_list();
    return L;
 }
 
-/*
+
 Ejercicio 2.
 Crea una función que reciba una lista de enteros (int*) y 
 retorne la suma de sus elementos.
