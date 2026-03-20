@@ -66,10 +66,11 @@ posiciona en el elemento anterior.
 
 void eliminaElementos(List*L, int elem){
 
-   void* actual = first(L)
+   void* actual = first(L);
    while(actual != NULL){
       if(actual == elem){
          popCurrent(L);
+         
       }
       else
       {
