@@ -44,3 +44,16 @@ exercises.c:81:23: error: expected ‘)’ before ‘(’ token
       |                       ^
       |                       )
 9bb1452
+Fri Mar 20 05:51:28 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:81:26: error: expected ‘;’ before ‘pop’
+   81 |          push(P2,top(P1))
+      |                          ^
+      |                          ;
+   82 |          pop(P1);
+      |          ~~~              
+ce066b0
