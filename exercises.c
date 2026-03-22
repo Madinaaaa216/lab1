@@ -56,7 +56,7 @@ int sumaLista(List *L) {
    int *actual = first(L);
    while(actual != NULL){
       sumatoria += *actual;
-      actual = next(actual);
+      actual = next(L);
       
       
    
