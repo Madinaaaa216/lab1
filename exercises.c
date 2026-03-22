@@ -159,8 +159,8 @@ int parentesisBalanceados(char *cadena) {
          }
 
       }
-      copy -= 1;
+      copy = copy -1;
 
-   }
+   
    return 1;
 }
