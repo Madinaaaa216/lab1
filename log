@@ -2091,3 +2091,23 @@ Sun Mar 22 07:39:24 PM UTC 2026:
  tests:  4|1
 total_score: 50/70
 6090dd9
+Sun Mar 22 07:43:47 PM UTC 2026: 
+ exercises.c | 18 ++++++++++++++++--
+ 1 file changed, 16 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:136:20: error: ‘candena’ undeclared (first use in this function); did you mean ‘cadena’?
+  136 |    for (int i = 0; candena[i] != '\0'; i++) {
+      |                    ^~~~~~~
+      |                    cadena
+exercises.c:136:20: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:147:20: error: ‘contador’ undeclared (first use in this function); did you mean ‘contador2’?
+  147 |    if(contador1 == contador 2)
+      |                    ^~~~~~~~
+      |                    contador2
+exercises.c:147:28: error: expected ‘)’ before numeric constant
+  147 |    if(contador1 == contador 2)
+      |      ~                     ^~
+      |                            )
+7715f41

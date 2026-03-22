@@ -131,10 +131,24 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
-   /*
    int contador1 = 0;
    int contador2 = 0;
-   */
+   for (int i = 0; candena[i] != '\0'; i++) {
+       if(cadena[i] == '('){
+          contador1 += 1;
+       }
+   }
+   for (int i = 0; candena[i] != '\0'; i++) {
+       if(cadena[i] == ')'){
+          contador2 += 1;
+       }
+   }
+
+   if(contador1 == contador 2)
+   {
+      return 1;
+   }
+   
    return 0;
 }
 
