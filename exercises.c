@@ -46,7 +46,7 @@ List* crea_lista() {
    return L;
 }
 
-/*
+
 Ejercicio 2.
 Crea una función que reciba una lista de enteros (int*) y 
 retorne la suma de sus elementos.

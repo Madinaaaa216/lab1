@@ -1345,3 +1345,12 @@ test.c:100:17: error: implicit declaration of function ‘sumaLista’ [-Wimplic
       |                 ^~~~~~~~~
 cc1: all warnings being treated as errors
 a9b2e1f
+Sun Mar 22 04:17:17 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c:50:11: error: expected ‘=’, ‘,’, ‘;’, ‘asm’ or ‘__attribute__’ before numeric constant
+   50 | Ejercicio 2.
+      |           ^~
+8291ce9
