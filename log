@@ -2117,3 +2117,19 @@ Sun Mar 22 07:44:29 PM UTC 2026:
  tests:  7|1
 total_score: 60/70
 e10a3ef
+Sun Mar 22 08:33:49 PM UTC 2026: 
+ exercises.c | 19 +++++--------------
+ 1 file changed, 5 insertions(+), 14 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:11: error: passing argument 1 of ‘printf’ makes pointer from integer without a cast [-Wint-conversion]
+  139 |    printf(contador);
+      |           ^~~~~~~~
+      |           |
+      |           int
+In file included from test.c:1:
+/nix/store/m3n0h7646c7qwf6dbvdqhslmxmv2dg3z-glibc-2.40-66-dev/include/stdio.h:363:43: note: expected ‘const char * restrict’ but argument is of type ‘int’
+  363 | extern int printf (const char *__restrict __format, ...);
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
+1e6c174
