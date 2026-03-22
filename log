@@ -2157,3 +2157,9 @@ exercises.c:141:4: error: ‘copy’ undeclared (first use in this function); di
       |    bcopy
 exercises.c:141:4: note: each undeclared identifier is reported only once for each function it appears in
 22a64af
+Sun Mar 22 09:05:02 PM UTC 2026: 
+ exercises.c | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+ tests:  3|2
+total_score: 40/70
+87fbd19
