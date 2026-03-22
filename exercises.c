@@ -138,9 +138,32 @@ int parentesisBalanceados(char *cadena) {
    if (contador%2 != 0){
       return 0;
    }
+   copy = contador;
+         
+   for (int i = 0; i < contador/2 ; i++) {
+      if (cadena[i] == '('){
+         if (cadena[contador] != ')'){
+            return 0;
+         }
+            
+      }
+      if (cadena[i] == '['){
+         if (cadena[contador] != ']'){
+            return 0;
+         }
+
+      }
+      if (cadena[i] == '{'){
+         if (cadena[contador] != '}'){
+            return 0;
+         }
+
+      }
+      contador -= 1;
+
+   }
 
    
 
    return 1;
 }
-
