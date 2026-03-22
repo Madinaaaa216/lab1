@@ -2010,3 +2010,32 @@ Sun Mar 22 07:28:54 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 cc58682
+Sun Mar 22 07:37:49 PM UTC 2026: 
+ exercises.c | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:48:7: error: unknown type name ‘num’; did you mean ‘enum’?
+   48 |       num* = i;
+      |       ^~~
+      |       enum
+exercises.c:48:12: error: expected identifier or ‘(’ before ‘=’ token
+   48 |       num* = i;
+      |            ^
+exercises.c:50:19: error: ‘num’ undeclared (first use in this function)
+   50 |       pushBack(L, num);
+      |                   ^~~
+exercises.c:50:19: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:47:12: error: unused variable ‘numeros’ [-Werror=unused-variable]
+   47 |       int* numeros = (int*) malloc(sizeof(int));
+      |            ^~~~~~~
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:135:8: error: unused variable ‘contador2’ [-Werror=unused-variable]
+  135 |    int contador2 = 0;
+      |        ^~~~~~~~~
+exercises.c:134:8: error: unused variable ‘contador1’ [-Werror=unused-variable]
+  134 |    int contador1 = 0;
+      |        ^~~~~~~~~
+cc1: all warnings being treated as errors
+a0b85c0

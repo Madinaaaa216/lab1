@@ -43,7 +43,14 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
+   for (int i = 1; i <= 10; i++) {
+      int* numeros = (int*) malloc(sizeof(int));
+      num* = i;
+
+      pushBack(L, num);
+   }
    return L;
+      
 }
 
 /*
@@ -124,6 +131,9 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 */
 
 int parentesisBalanceados(char *cadena) {
+   int contador1 = 0;
+   int contador2 = 0;
+   
    return 0;
 }
 
