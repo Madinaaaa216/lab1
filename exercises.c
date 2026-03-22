@@ -33,7 +33,7 @@ void imprime_y_vacia_pila(Stack *P) {
    printf("]\n");
 }
 
-/* 
+/*
 Ejercicio 1.
 Crea una Lista y agrega punteros a elementos del 1 al 10.
 Recuerda que la lista almacena punteros, por lo que
