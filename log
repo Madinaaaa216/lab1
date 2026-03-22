@@ -2039,3 +2039,25 @@ exercises.c:134:8: error: unused variable ‘contador1’ [-Werror=unused-variab
       |        ^~~~~~~~~
 cc1: all warnings being treated as errors
 a0b85c0
+Sun Mar 22 07:38:05 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:48:7: error: unknown type name ‘num’; did you mean ‘enum’?
+   48 |       num* = i;
+      |       ^~~
+      |       enum
+exercises.c:48:12: error: expected identifier or ‘(’ before ‘=’ token
+   48 |       num* = i;
+      |            ^
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:135:8: error: unused variable ‘contador2’ [-Werror=unused-variable]
+  135 |    int contador2 = 0;
+      |        ^~~~~~~~~
+exercises.c:134:8: error: unused variable ‘contador1’ [-Werror=unused-variable]
+  134 |    int contador1 = 0;
+      |        ^~~~~~~~~
+cc1: all warnings being treated as errors
+fb0c01f
