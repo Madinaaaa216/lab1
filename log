@@ -1332,3 +1332,16 @@ arraylist.c:37:6: error: ‘pushFront’ defined but not used [-Werror=unused-fu
       |      ^~~~~~~~~
 cc1: all warnings being treated as errors
 7d7fec4
+Sun Mar 22 04:14:17 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c:66:1: error: "/*" within comment [-Werror=comment]
+   66 | /*
+test.c: In function ‘test_suma_lista’:
+test.c:100:17: error: implicit declaration of function ‘sumaLista’ [-Wimplicit-function-declaration]
+  100 |     int suma2 = sumaLista(L);
+      |                 ^~~~~~~~~
+cc1: all warnings being treated as errors
+a9b2e1f
