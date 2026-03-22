@@ -138,7 +138,7 @@ int parentesisBalanceados(char *cadena) {
    if (contador%2 != 0){
       return 0;
    }
-   int copy = contador;
+   int copy = contador -1;
    
    for (int i = 0; i < (contador/2) ; i++) {
       if (cadena[i] == '('){
