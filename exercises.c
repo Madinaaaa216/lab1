@@ -135,11 +135,12 @@ int parentesisBalanceados(char *cadena) {
    for (int i = 0; cadena[i] != '\0'; i++) {
           contador += 1;
        }
-   
-   printf("%d",contador);
+   if (contador%2 != 0){
+      return 0;
+   }
 
    
 
-   return 0;
+   return 1;
 }
 
