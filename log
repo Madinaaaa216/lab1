@@ -2061,3 +2061,17 @@ exercises.c:134:8: error: unused variable ‘contador1’ [-Werror=unused-variab
       |        ^~~~~~~~~
 cc1: all warnings being treated as errors
 fb0c01f
+Sun Mar 22 07:38:30 PM UTC 2026: 
+ exercises.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:48:7: error: unknown type name ‘num’; did you mean ‘enum’?
+   48 |       num* = i;
+      |       ^~~
+      |       enum
+exercises.c:48:12: error: expected identifier or ‘(’ before ‘=’ token
+   48 |       num* = i;
+      |            ^
+6371fd3
