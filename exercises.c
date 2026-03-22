@@ -162,5 +162,7 @@ int parentesisBalanceados(char *cadena) {
       copy = copy -1;
 
    
+   
+   }
    return 1;
 }
