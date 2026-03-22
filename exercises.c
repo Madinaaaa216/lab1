@@ -136,7 +136,7 @@ int parentesisBalanceados(char *cadena) {
           contador += 1;
        }
    
-   printf(contador);
+   printf("%d",contador);
 
    
 
